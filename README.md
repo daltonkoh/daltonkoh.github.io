@@ -1,4 +1,13 @@
-# Dalton Koh — portfolio
+# Dalton Koh | Gameplay, tools & software engineering
+
+DigiPen Singapore and Singapore Institute of Technology computer science student. I build gameplay systems, editor tools and interactive 3D software in C++, C#, Unity and Godot. Available for an internship from 3 May 2027 to 9 April 2028.
+
+[Live portfolio](https://daltonkoh.github.io/) · [Résumé](https://daltonkoh.github.io/assets/Dalton-Koh-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/dalton-koh/)
+
+- [Echoes Below](https://daltonkoh.github.io/#echoes): Connected C++ engine audio to C# gameplay and tuned the damage cue.
+- [Nookified](https://daltonkoh.github.io/#nookified): Built room-shape editing and furniture controls for a team-built Unity room-planning prototype.
+- [Beyond Us](https://daltonkoh.github.io/#beyond-us): Led the prototype’s design and 3D ship layout and worked on world-damage feedback.
+
 
 A static portfolio for GitHub Pages. No build or package installation is required.
 
