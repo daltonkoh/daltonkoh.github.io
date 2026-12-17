@@ -3,6 +3,7 @@ const dialog = document.querySelector('#media-dialog');
 const dialogTitle = document.querySelector('#dialog-title');
 const content = document.querySelector('#dialog-content');
 const videos = {
+  dontsplode: { title: 'DontSplode gameplay trailer', file: 'dontsplode', text: 'Gameplay from the team-built Unity puzzle that won Crowd Favourite at NUS GameCraft! 2026. Programming credits: Lem, Ubai and Dalton.' },
   echoes: { title: 'Echoes Below — gameplay', file: 'echoes', text: 'A 57-second excerpt from the team game: menu, sound settings and early underwater gameplay. My contributions focus on engine audio, script bindings, menus and scene transitions.' },
   beyond: { title: 'Beyond Us — gameplay', file: 'beyond', text: 'The team game showcase: multiplayer lobbies, ship exploration, collecting scrap, building and repairing towers, and manned cannons. This is prototype footage.' },
   fish: { title: 'Flow fields & boids', file: 'fish', text: 'A 45-second excerpt showing the cave simulation and its flow-field visualisation. This recording focuses on behaviour and debugging views.' }
